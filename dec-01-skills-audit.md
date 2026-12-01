@@ -16,18 +16,18 @@ Rate each area honestly — 0 = never used, 1 = seen it / basic, 2 = used it at 
 | QA leadership (test strategy, leading testers, release decisions) | 3
 | Retail / POS testing (your specialty — device, payment, checkout flows) | 3
 | Device / hardware testing | 3
-| Python | | |1
-| TypeScript / JavaScript | | |0
-| Java | | |0
-| Playwright | | |0
-| Selenium | | |1
-| API testing (GET/POST, status codes, response validation) | | |2
-| SQL / test data | | |2
-| Git (commits, branches, pull requests) | | |1
-| CI/CD (GitHub Actions or similar) | | |1
-| Docker basics | | |0
-| AI / LLM basics (prompts, tokens, hallucination) | | |1
-| Using AI to draft test cases / test data | |1 
+| Python | 1
+| TypeScript / JavaScript | 0
+| Java | 0
+| Playwright | 0
+| Selenium | 1
+| API testing (GET/POST, status codes, response validation) | 2
+| SQL / test data | 2
+| Git (commits, branches, pull requests) | 1
+| CI/CD (GitHub Actions or similar) | 1
+| Docker basics | 0
+| AI / LLM basics (prompts, tokens, hallucination) | 1
+| Using AI to draft test cases / test data | 1 
 
 **Finish with two lines:**
 - My strongest programming language is: ______________ (this locks the track for Dec 2)
