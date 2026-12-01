@@ -13,9 +13,9 @@ Rate each area honestly — 0 = never used, 1 = seen it / basic, 2 = used it at 
 | Area | Rating (0–3) | Notes / examples from your work |
 |---|---|---|
 | Manual QA & test design (test cases, edge cases, bug reports) | 3
-| QA leadership (test strategy, leading testers, release decisions) | | |3
-| Retail / POS testing (your specialty — device, payment, checkout flows) | | |3
-| Device / hardware testing | | |3
+| QA leadership (test strategy, leading testers, release decisions) | 3
+| Retail / POS testing (your specialty — device, payment, checkout flows) | 3
+| Device / hardware testing | 3
 | Python | | |1
 | TypeScript / JavaScript | | |0
 | Java | | |0
