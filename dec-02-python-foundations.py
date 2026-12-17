@@ -4,6 +4,11 @@ Store a test case as variables: its name (str), the number of steps (int),
 whether it passed (bool), and its steps as a list. Print each one with a label,
 e.g. `print("Test:", test_case_name)`. Then change the passed value to `False`
 and print it again.
+test = test case
+name = "test_case_name"
+number of steps = 10
+steps = [1,2,3,4,5,6,7,8,9,10]
+print
 
   # Exercise 2
 **Exercise 2 — POS checkout total (25 min)**
